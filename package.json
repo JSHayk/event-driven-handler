@@ -1,0 +1,25 @@
+{
+  "name": "event-driven-user-limit-handler",
+  "version": "1.0.0",
+  "description": "Event-driven handler for AWS Kinesis events that maintains UserLimit entities",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "aws",
+    "kinesis",
+    "event-driven",
+    "user-limits",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
